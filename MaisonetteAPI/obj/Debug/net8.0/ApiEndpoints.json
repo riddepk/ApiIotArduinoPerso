@@ -1,0 +1,138 @@
+[
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.HouseStateController",
+    "Method": "GetState",
+    "RelativePath": "api/HouseState",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.HouseStateController",
+    "Method": "AddHouseState",
+    "RelativePath": "api/HouseState/AddState",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "houseState",
+        "Type": "MaisonetteAPI.Entities.HouseState",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.HouseStateController",
+    "Method": "ToggleLight",
+    "RelativePath": "api/HouseState/Fan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.HouseStateController",
+    "Method": "ToggleFan",
+    "RelativePath": "api/HouseState/Fan",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "houseState",
+        "Type": "MaisonetteAPI.Entities.HouseState",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.HouseStateController",
+    "Method": "GetHumidity",
+    "RelativePath": "api/HouseState/Humidity",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.HouseStateController",
+    "Method": "ToggleHumidity",
+    "RelativePath": "api/HouseState/Humidity",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "houseState",
+        "Type": "MaisonetteAPI.Entities.HouseState",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.HouseStateController",
+    "Method": "ToggleHumidityTemp",
+    "RelativePath": "api/HouseState/HumidTemp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "houseState",
+        "Type": "MaisonetteAPI.Entities.HouseState",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.HouseStateController",
+    "Method": "GetTemp",
+    "RelativePath": "api/HouseState/Temperature",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.UserController",
+    "Method": "Authenticate",
+    "RelativePath": "api/User",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userSearch",
+        "Type": "MaisonetteAPI.Entities.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MaisonetteAPI.Controllers.UserController",
+    "Method": "AddUser",
+    "RelativePath": "api/User/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userSearch",
+        "Type": "MaisonetteAPI.Entities.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

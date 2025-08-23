@@ -1,0 +1,129 @@
+<header>
+  <h1>La Petite Maisonnette dans l'ioT </h1>
+  <button (click)="LaunchFan()">Fan</button>
+</header>
+
+<main>
+  <h2> House State  </h2>
+  <!-- =========================== Conditionne l'affichage des champs  -->
+<div class="field-container"> <!-- ============================= Cadre pour temperatures / humidite ======-->
+ <h3 class="field-title"> Temperature / Humidity</h3>   
+@if(affDetails){
+    <dl> 
+      <div style="display: flex; gap: 10px;">
+        <dt> Temperature: </dt>
+        <dd>{{houseState?.temperature}}°C</dd>
+      </div>
+      <div style="display: flex; gap: 10px;">
+        <dt> Humidity: </dt>
+        <dd>{{houseState?.humidity}}%</dd>
+      </div>
+    </dl>
+} 
+
+<button (click)="switchLight()">💡</button>
+<button (click)="getTemperature()">🌡</button>
+
+
+<!-- ------------------  Gestion des temperatures / Humiditee ----------->
+<form [formGroup]="houseStateForm" (ngSubmit)="saveData()">
+  <div>
+    <label>Temperature</label>
+    <input formControlName="temperature" name="temperature" type="number">
+        <!-- ================ Verif si il y a des erreurs TEMPERATURE ==================-->
+    @if (getFieldErrors('temperature').length > 0) {
+      <div class="alert">
+        @for (error of getFieldErrors('temperature'); track error) {
+          <div>{{ error }}</div>
+        }
+     </div>
+    }
+  </div>
+
+  <div>
+    <label>Humidité</label>
+    <input formControlName="humidity" name="humidity" type="number">
+        <!-- ================ Verif si il y a des erreurs HUMIDITY ==================-->
+    @if (getFieldErrors('humidity').length > 0) {
+      <div class="alert">
+        @for (error of getFieldErrors('humidity'); track error) {
+          <div>{{ error }}</div>
+        }
+     </div>
+    }
+  </div>
+  <button>Sauvegarder</button>
+</form>
+
+</div>  
+ <form [formGroup]="lcdForm" (ngSubmit)="SendMsg()">
+    <div class="field-container "> <!-- =============================  ======-->
+      <h3 class="field-title"> Ecriture Text dans LCD </h3>   
+        <div>
+            <label>Ligne 1 </label>
+            <input formControlName="txtLcd1" name="txtLcd1" type="text">
+                <!-- ================ Verif si il y a des erreurs Ligne 1 ==================-->
+            @if (getFieldErrors('txtLcd1').length > 0) {
+              <div class="alert">
+                @for (error of getFieldErrors('txtLcd1'); track error) {
+                  <div>{{ error }}</div>
+                }
+              </div>
+            }
+          </div>
+          <div>
+            <label>Ligne 2 </label>
+            <input formControlName="txtLcd2" name="txtLcd2" type="text">
+                <!-- ================ Verif si il y a des erreurs Ligne 2 ==================-->
+            @if (getFieldErrors('txtLcd2').length > 0) {
+              <div class="alert">
+                @for (error of getFieldErrors('txtLcd2'); track error) {
+                  <div>{{ error }}</div>
+                }
+              </div>
+            }
+          </div>
+          <button class="square-button lcd-form" width="100" height="100">Send</button>
+    </div>
+</form> 
+<br><br><br>
+
+<form [formGroup]="userForm" (ngSubmit)="login()" class="login-container">
+<h2> Login </h2>
+<br>
+  <div>
+    <label> Username : </label>
+    <input formControlName="username" name="username" type="text">
+    <!-- ================ Verif si il y a des erreurs USERNAME ==================-->
+    @if (getFieldErrors('username').length > 0) {
+      <div class="alert">
+        @for (error of getFieldErrors('username'); track error) {
+          <div>{{ error }}</div>
+        }
+     </div>
+    }
+</div>
+<br>
+
+  <div>
+    <label> Password  : </label>
+    <input formControlName="password" name="password" type="password">    
+        <!-- ================ Verif si il y a des erreurs  PASSWORD ==============-->
+    @if (getFieldErrors('password').length > 0) {
+      <div class="alert">
+        @for (error of getFieldErrors('password'); track error) {
+          <div>{{ error }}</div>
+        }
+      </div>
+    }
+  </div>
+  <br>
+  <button>Login</button>
+
+</form>
+
+</main>
+<!-- ==================================  Bas de Page =============================== -->
+<footer>
+  <p> Net IOT © Copyrights </p>
+</footer>

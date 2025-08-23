@@ -1,0 +1,6 @@
+@MaisonetteAPI_HostAddress = http://localhost:5118
+
+GET {{MaisonetteAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
