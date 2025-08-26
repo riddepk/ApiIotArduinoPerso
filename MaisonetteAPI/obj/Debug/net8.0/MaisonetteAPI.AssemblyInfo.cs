@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MaisonetteAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad19342ca68f59b55dbdcef3c089e80f5b850e05")]
 [assembly: System.Reflection.AssemblyProductAttribute("MaisonetteAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MaisonetteAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
